@@ -150,7 +150,7 @@ git clone https://github.com/your-username/library-management-system.git
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Yasas**
 
 Bachelor of Information and Communication Technology (BICT)
 
